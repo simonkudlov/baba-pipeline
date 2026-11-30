@@ -8,3 +8,6 @@ No replies on the 7 sent. No follow-ups due yet. Sent Wabash Mutual Telephone (I
 
 ## [2026-11-23] BABA prospecting run (cloud)
 No replies visible in Gmail for the 8 sent. No follow-ups due (earliest sent 11-19). Drafted Hamilton (NE), no published email for Dan Molliconi. Only 1 of 3 prospects found with a named contact.
+
+## [2026-11-30] BABA prospecting run (cloud)
+No replies visible in Gmail. Found 7 follow-ups already sent 2026-11-27 (not in tracker), so no new follow-ups sent and my duplicate drafts were deleted. Drafted Mobius Communications (NE), no published email. BEK (ND) skipped, no named contact.
