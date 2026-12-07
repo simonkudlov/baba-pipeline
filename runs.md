@@ -14,3 +14,6 @@ No replies visible in Gmail. Found 7 follow-ups already sent 2026-11-27 (not in 
 
 ## [2026-12-04] BABA prospecting run (cloud)
 No replies visible in Gmail. Closed the 7 rows followed up on 2026-11-27 (7 days, no reply). Drafted New Hampshire Electric Co-op and Valley Telephone Cooperative (no verified email, nothing sent). Leaco (NM) skipped, no verified named contact.
+
+## [2026-12-07] BABA prospecting run (cloud)
+No replies visible in Gmail (no open sent rows; Decatur still waiting on a human to email Sam Ruf). No follow-ups due. No new prospects drafted: searches returned mostly already-tracked co-ops. Pioneer Telephone (KS, preliminary $7.84M, 295 locations) skipped: only unverified 2021 email for Catherine Moyer and unconfirmed title.
