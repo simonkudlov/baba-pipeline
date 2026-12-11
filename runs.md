@@ -17,3 +17,6 @@ No replies visible in Gmail. Closed the 7 rows followed up on 2026-11-27 (7 days
 
 ## [2026-12-07] BABA prospecting run (cloud)
 No replies visible in Gmail (no open sent rows; Decatur still waiting on a human to email Sam Ruf). No follow-ups due. No new prospects drafted: searches returned mostly already-tracked co-ops. Pioneer Telephone (KS, preliminary $7.84M, 295 locations) skipped: only unverified 2021 email for Catherine Moyer and unconfirmed title.
+
+## [2026-12-11] BABA prospecting run (cloud)
+No open sent rows to check and no replies visible in Gmail. No follow-ups due. Sent PSC Fiber (IN), email from the state grant agreement. Only 1 of 3 prospects found with a verified named contact.

@@ -1,6 +1,6 @@
 ---
 type: tracker
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 # BABA Prospects
 
@@ -26,5 +26,6 @@ Outreach tracker for Simon's BABA Compliance Service. Updated by the scheduled c
 | Mobius Communications | NE | Tonya Mayer, General Manager | (not published; mobiuscom.com is a placeholder page) | drafted – needs email | | | Hook: $1,979,312 BEAD grant (of $2,827,598 project) for fiber in rural Dawes County incl. Chadron State Park. Source: alliancetimes.com/?p=31869. Draft has no sample attached: add address and attach the file. |
 | New Hampshire Electric Cooperative (NH Broadband) | NH | Michael Jennings, President & CEO | (not published; info@nhbroadband.com, 866-431-1928) | drafted – needs email | | | Hook: $5.58M BEAD award, 126+ miles new fiber to 2,500+ homes and businesses in 23 communities, 100% FTTH. Source: nhbroadband.com BEAD announcement (May 12 2026). Draft has no sample attached: add address and attach the file. |
 | Valley Telephone Cooperative | NM/AZ | Troy Judd, CEO | (troy.judd@teamvtc.net appears only on an undated 2023 press release, not verified; main line 520-384-2231 or 800-421-5711) | drafted – needs email | | | Hook: $6.9M BEAD grant (of $7.9M NM award with Leaco, announced Dec 3 2026) for fiber in southern NM. Sources: wisevoter.com NM BEAD article (secondary); vtc.net 2023 new CEO release. Draft has no sample attached: confirm email and attach the file. |
+| Perry-Spencer Rural Telephone Coop (PSC Fiber) | IN | Beth Hauser, Special Projects Coordinator and designated Project Manager | bhauser@pscfiber.net | sent | 2026-12-11 | | Hook: $1,816,948.75 BEAD subaward plus $617,951.25 match ($2.43M total), Project Area IBO-1268, agreement signed 2026-09-21. Source: in.gov/indianabroadband/files/Perry-Spencer-Rural-Telephone-Coop-PSC-STIND_0000000000000000000101783_0.pdf (email in notice and project personnel sections). Sample attached. |
 
-**Pipeline:** 8 contacted · 8 drafted · 1 reply (Decatur, wrong person, pointed to Sam Ruf) · 0 invoices received · 7 closed – no reply (12-04)
+**Pipeline:** 9 contacted · 9 drafted · 1 reply (Decatur, wrong person, pointed to Sam Ruf) · 0 invoices received · 7 closed – no reply (12-04) · 1 sent 12-11 (PSC Fiber)
